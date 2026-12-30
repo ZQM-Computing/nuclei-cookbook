@@ -27,6 +27,10 @@ A **Nuclei cookbook** for bounded, authorized template scanning. Patterns are dr
 
 Security practitioners who run template-based checks against their own assets.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
